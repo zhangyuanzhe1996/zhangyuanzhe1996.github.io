@@ -13,7 +13,6 @@ My research focuses on **scalable and trustworthy decentralized systems**, spann
 
 I welcome research and industry collaborations in these areas. Please contact me at [Yuanzhe.zhang@ntu.edu.sg](mailto:Yuanzhe.zhang@ntu.edu.sg).
 
-[Publications](/publication/) | [Academic Activities](/academic/)
 
 ## Research Interests
 
